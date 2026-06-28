@@ -1,0 +1,20 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+go.sum
+
+# env
+.env
+
+# vendor
+vendor/
+
+# IDE
+.vscode/
+.idea/
+

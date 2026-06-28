@@ -1,0 +1,13 @@
+- [ ] Scaffold Go project with required folder structure (cmd/server, internal/*, migrations, docs).
+- [ ] Add go.mod/go.sum with Go 1.24+, Gin, GORM, PostgreSQL driver, UUID, godotenv.
+- [ ] Implement configuration loader (env vars + defaults) in internal/config.
+- [ ] Implement database init + GORM models + repositories.
+- [ ] Implement service layer for shorten/redirect/list/update/delete/click counter.
+- [ ] Implement HTTP handlers + centralized error handling + request validation.
+- [ ] Implement routes (api/v1 + redirect route + health).
+- [ ] Add graceful shutdown in cmd/server/main.go.
+- [ ] Add migrations SQL (or auto-migrate wiring) under migrations/.
+- [ ] Add README.md with setup + API docs.
+- [ ] Add .env.example.
+- [ ] Run `go test ./...` (or `go test` equivalent) and `go vet`.
+

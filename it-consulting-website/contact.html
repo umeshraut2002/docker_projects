@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | NexaCore IT Consulting</title>
+  <meta name="description" content="Contact NexaCore IT Consulting to schedule an assessment or book a consultation for cloud modernization, cybersecurity, and managed IT strategy.">
+  <meta name="author" content="NexaCore IT Consulting">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="NexaCore home">
+        <img src="images/logo.svg" alt="" width="42" height="42">
+        <span>NexaCore</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" data-nav-menu>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a class="active" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+
+      <a class="btn btn-primary nav-cta" href="contact.html">Book a Consultation</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1>Let’s discuss your modernization goals.</h1>
+          <p>Share a few details and we’ll respond with next steps for an assessment or consultation.</p>
+        </div>
+        <img src="images/contact-team.svg" alt="Contact us" />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <div>
+          <div class="section-heading">
+            <p class="eyebrow">Request form</p>
+            <h2>Schedule an assessment</h2>
+            <p>We typically respond within 1 business day.</p>
+          </div>
+
+          <form id="contact-form" class="form-card" autocomplete="on">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" required placeholder="Your name" />
+            </label>
+
+            <label>
+              <span>Work email</span>
+              <input name="email" type="email" required placeholder="you@company.com" />
+            </label>
+
+            <label>
+              <span>Company</span>
+              <input name="company" type="text" placeholder="Company name" />
+            </label>
+
+            <label>
+              <span>What do you need help with?</span>
+              <select name="topic" required>
+                <option value="">Select an option</option>
+                <option value="cloud">Cloud Transformation</option>
+                <option value="security">Cybersecurity Advisory</option>
+                <option value="managed-it">Managed IT Strategy</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required placeholder="Briefly describe your current environment and goals."></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Send request</button>
+
+            <p class="form-note" id="contact-form-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside>
+          <div class="feature-panel">
+            <h3>Direct contact</h3>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> <a href="mailto:hello@nexacore.example">hello@nexacore.example</a></li>
+              <li><strong>Phone:</strong> <a href="tel:+15550148300">+1 (555) 014-8300</a></li>
+              <li><strong>Hours:</strong> Mon-Fri, 9:00-18:00</li>
+            </ul>
+
+            <h3 style="margin-top: 1.5rem;">What happens next?</h3>
+            <ol class="steps">
+              <li>We review your request and confirm the best engagement type.</li>
+              <li>We schedule a short discovery call.</li>
+              <li>You receive a clear assessment plan and timeline.</li>
+            </ol>
+
+            <p class="small muted">Note: this demo form submits via the backend API if available. Otherwise, it falls back to mailto.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-card">
+        <div>
+          <p class="eyebrow">Prefer to talk first?</p>
+          <h2>Book time with an expert consultant.</h2>
+          <p>We’ll help you prioritize the most impactful next steps.</p>
+        </div>
+        <a class="btn btn-secondary" href="mailto:hello@nexacore.example?subject=Consultation%20Request">Email us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <img src="images/logo.svg" alt="" width="38" height="38">
+          <span>NexaCore</span>
+        </a>
+        <p>Professional IT consulting for cloud, cybersecurity, infrastructure, and digital transformation programs.</p>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:hello@nexacore.example">hello@nexacore.example</a></li>
+          <li><a href="tel:+15550148300">+1 (555) 014-8300</a></li>
+          <li>Mon-Fri, 9:00-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year></span> NexaCore IT Consulting. All rights reserved.</p>
+      <p>Built with pure HTML, CSS, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
